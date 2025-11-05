@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tabla Periódica</title>
+    <!-- Bootstrap CSS (CDN) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Tu CSS personalizado (archivo local) -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- tu .container con estilos en style.css -->
+      <div class="bs-inner container-fluid py-4">
+        <!-- Encabezado -->
+        <header class="row mb-3">
+          <div class="col-12 text-center">
+            <h1 class="fw-bold">Tabla periódica</h1>
+            <h3 class="text-muted">Datos de la tabla periódica</h3>
+          </div>
+        </header>
+        <!-- Lista + Leyenda -->
+        <section
+          class="row g-4"
+          aria-label="Datos y clasificación de elementos"
+        >
+          <div class="col-12 col-lg-7">
+            <ul class="list-group">
+              <li class="list-group-item">
+                El primer elemento en existir fue el hidrógeno.
+              </li>
+              <li class="list-group-item">
+                El helio fue descubierto en el espacio.
+              </li>
+              <li class="list-group-item">
+                El carbono es esencial para los seres vivos.
+              </li>
+              <li class="list-group-item">
+                El oxígeno es vital para que funcione el cerebro.
+              </li>
+              <li class="list-group-item">La sal de mesa es sodio + cloro.</li>
+              <li class="list-group-item">
+                El calcio es el metal más abundante.
+              </li>
+              <li class="list-group-item">
+                Obtenemos magnesio de las plantas verdes que conocemos.
+              </li>
+              <li class="list-group-item">
+                El hierro es el metal más utilizado ya que es muy duro.
+              </li>
+              <li class="list-group-item">
+                Un trozo del tamaño de un grano de arroz de oro puede cubrir un
+                m².
+              </li>
+              <li class="list-group-item">
+                Carrocerías, barcos y piezas de aviones utilizan el aluminio por
+                su ligereza y resistencia.
+              </li>
+              <li class="list-group-item">
+                El mercurio es el elemento líquido más pesado.
+              </li>
+            </ul>
+          </div>
+          <aside class="col-12 col-lg-5" aria-label="Leyenda de colores">
+            <!-- CLASIFICACIÓN DE ELEMENTOS -->
+            <div class="card mt-4">
+              <div class="card-header bg-primary text-white">
+                Clasificación de elementos
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-6">
+                    <h6>Metales</h6>
+                    <p>
+                      <span class="color-box-alcalinos"></span> Metales
+                      alcalinos
+                    </p>
+                    <p>
+                      <span class="color-box-alcalinoterreos"></span> Metales
+                      alcalinotérreos
+                    </p>
+                    <p>
+                      <span class="color-box-transicion"></span> Metales de
+                      transición
+                    </p>
+                    <p>
+                      <span class="color-box-bloquep"></span> Metales del bloque
+                      p
+                    </p>
+                    <p><span class="color-box-lantanidos"></span> Lantánidos</p>
+                    <p><span class="color-box-actinidos"></span> Actínidos</p>
+                  </div>
+                  <div class="col-6">
+                    <h6>No metales</h6>
+                    <p><span class="color-box-no-metales"></span> No metales</p>
+                    <p><span class="color-box-halogenos"></span> Halógenos</p>
+                    <p>
+                      <span class="color-box-gases-nobles"></span> Gases nobles
+                    </p>
+                    <p><span class="color-box-metaloides"></span> Metaloides</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+        <!-- Tabla periódica (wrapper responsive) -->
+        <main
+          class="row mt-4"
+          role="main"
+          aria-label="Tabla periódica completa"
+        >
+          <div class="col-12">
+            <div class="table-responsive">
+              <!-- permite scroll horizontal si es necesario -->
+              <div class="periodic-table">
+                <!-- Fila 1 - H -->
+                <div class="element non-metal">
+                  <p>1</p>
+                  <h2>H</h2>
+                  <p>1.00794</p>
+                  <p>HIDRÓGENO</p>
+                </div>
+                <!-- espacio grande con imagen decorativa -->
+                <div class="empty-gold col-span-16"></div>
+                <!-- Helio -->
+                <div class="element noble-gas">
+                  <p>2</p>
+                  <h2>He</h2>
+                  <p>4.002602</p>
+                  <p>HELIO</p>
+                </div>
+                <!-- Período 2 -->
+                <div class="element alkali-metal">
+                  <p>3</p>
+                  <h2>Li</h2>
+                  <p>6.941</p>
+                  <p>LITIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>4</p>
+                  <h2>Be</h2>
+                  <p>9.012182</p>
+                  <p>BERILIO</p>
+                </div>
+                <div class="empty col-span-10"></div>
+                <div class="element metalloid">
+                  <p>5</p>
+                  <h2>B</h2>
+                  <p>10.811</p>
+                  <p>BORO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>6</p>
+                  <h2>C</h2>
+                  <p>12.011</p>
+                  <p>CARBONO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>7</p>
+                  <h2>N</h2>
+                  <p>14.00674</p>
+                  <p>NITRÓGENO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>8</p>
+                  <h2>O</h2>
+                  <p>15.9994</p>
+                  <p>OXÍGENO</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>9</p>
+                  <h2>F</h2>
+                  <p>18.9984032</p>
+                  <p>FLÚOR</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>10</p>
+                  <h2>Ne</h2>
+                  <p>20.1797</p>
+                  <p>NEÓN</p>
+                </div>
+                <!-- Período 3 -->
+                <div class="element alkali-metal">
+                  <p>11</p>
+                  <h2>Na</h2>
+                  <p>22.989768</p>
+                  <p>SODIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>12</p>
+                  <h2>Mg</h2>
+                  <p>24.3050</p>
+                  <p>MAGNESIO</p>
+                </div>
+                <div class="empty col-span-10"></div>
+                <div class="element p-block-metal">
+                  <p>13</p>
+                  <h2>Al</h2>
+                  <p>26.981539</p>
+                  <p>ALUMINIO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>14</p>
+                  <h2>Si</h2>
+                  <p>28.0855</p>
+                  <p>SILICIO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>15</p>
+                  <h2>P</h2>
+                  <p>30.973762</p>
+                  <p>FÓSFORO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>16</p>
+                  <h2>S</h2>
+                  <p>32.066</p>
+                  <p>AZUFRE</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>17</p>
+                  <h2>Cl</h2>
+                  <p>35.4527</p>
+                  <p>CLORO</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>18</p>
+                  <h2>Ar</h2>
+                  <p>39.948</p>
+                  <p>ARGÓN</p>
+                </div>
+                <!-- Período 4 -->
+                <div class="element alkali-metal">
+                  <p>19</p>
+                  <h2>K</h2>
+                  <p>39.0983</p>
+                  <p>POTASIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>20</p>
+                  <h2>Ca</h2>
+                  <p>40.078</p>
+                  <p>CALCIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>21</p>
+                  <h2>Sc</h2>
+                  <p>44.955910</p>
+                  <p>ESCANDIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>22</p>
+                  <h2>Ti</h2>
+                  <p>47.88</p>
+                  <p>TITANIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>23</p>
+                  <h2>V</h2>
+                  <p>50.9415</p>
+                  <p>VANADIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>24</p>
+                  <h2>Cr</h2>
+                  <p>51.9961</p>
+                  <p>CROMO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>25</p>
+                  <h2>Mn</h2>
+                  <p>54.93805</p>
+                  <p>MANGANESO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>26</p>
+                  <h2>Fe</h2>
+                  <p>55.847</p>
+                  <p>HIERRO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>27</p>
+                  <h2>Co</h2>
+                  <p>58.93320</p>
+                  <p>COBALTO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>28</p>
+                  <h2>Ni</h2>
+                  <p>58.6934</p>
+                  <p>NÍQUEL</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>29</p>
+                  <h2>Cu</h2>
+                  <p>63.546</p>
+                  <p>COBRE</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>30</p>
+                  <h2>Zn</h2>
+                  <p>65.39</p>
+                  <p>ZINC</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>31</p>
+                  <h2>Ga</h2>
+                  <p>69.723</p>
+                  <p>GALIO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>32</p>
+                  <h2>Ge</h2>
+                  <p>72.61</p>
+                  <p>GERMANIO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>33</p>
+                  <h2>As</h2>
+                  <p>74.92159</p>
+                  <p>ARSÉNICO</p>
+                </div>
+                <div class="element non-metal">
+                  <p>34</p>
+                  <h2>Se</h2>
+                  <p>78.96</p>
+                  <p>SELENIO</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>35</p>
+                  <h2>Br</h2>
+                  <p>79.904</p>
+                  <p>BROMO</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>36</p>
+                  <h2>Kr</h2>
+                  <p>83.80</p>
+                  <p>KRIPTÓN</p>
+                </div>
+                <!-- Período 5 -->
+                <div class="element alkali-metal">
+                  <p>37</p>
+                  <h2>Rb</h2>
+                  <p>85.4678</p>
+                  <p>RUBIDIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>38</p>
+                  <h2>Sr</h2>
+                  <p>87.62</p>
+                  <p>ESTRONCIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>39</p>
+                  <h2>Y</h2>
+                  <p>88.90585</p>
+                  <p>ITRIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>40</p>
+                  <h2>Zr</h2>
+                  <p>91.224</p>
+                  <p>ZIRCONIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>41</p>
+                  <h2>Nb</h2>
+                  <p>92.90638</p>
+                  <p>NIOBIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>42</p>
+                  <h2>Mo</h2>
+                  <p>95.94</p>
+                  <p>MOLIBDENO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>43</p>
+                  <h2>Tc</h2>
+                  <p>(97.9072)</p>
+                  <p>TECNECIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>44</p>
+                  <h2>Ru</h2>
+                  <p>101.07</p>
+                  <p>RUTENIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>45</p>
+                  <h2>Rh</h2>
+                  <p>102.90550</p>
+                  <p>RODIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>46</p>
+                  <h2>Pd</h2>
+                  <p>106.42</p>
+                  <p>PALADIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>47</p>
+                  <h2>Ag</h2>
+                  <p>107.8682</p>
+                  <p>PLATA</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>48</p>
+                  <h2>Cd</h2>
+                  <p>112.411</p>
+                  <p>CADMIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>49</p>
+                  <h2>In</h2>
+                  <p>114.818</p>
+                  <p>INDIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>50</p>
+                  <h2>Sn</h2>
+                  <p>118.710</p>
+                  <p>ESTAÑO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>51</p>
+                  <h2>Sb</h2>
+                  <p>121.760</p>
+                  <p>ANTIMONIO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>52</p>
+                  <h2>Te</h2>
+                  <p>127.60</p>
+                  <p>TELURIO</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>53</p>
+                  <h2>I</h2>
+                  <p>126.90447</p>
+                  <p>YODO</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>54</p>
+                  <h2>Xe</h2>
+                  <p>131.29</p>
+                  <p>XENÓN</p>
+                </div>
+                <!-- Período 6 -->
+                <div class="element alkali-metal">
+                  <p>55</p>
+                  <h2>Cs</h2>
+                  <p>132.90545</p>
+                  <p>CESIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>56</p>
+                  <h2>Ba</h2>
+                  <p>137.327</p>
+                  <p>BARIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>57</p>
+                  <h2>La</h2>
+                  <p>138.9055</p>
+                  <p>LANTANO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>72</p>
+                  <h2>Hf</h2>
+                  <p>178.49</p>
+                  <p>HAFNIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>73</p>
+                  <h2>Ta</h2>
+                  <p>180.9479</p>
+                  <p>TÁNTALO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>74</p>
+                  <h2>W</h2>
+                  <p>183.84</p>
+                  <p>TUNGSTENO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>75</p>
+                  <h2>Re</h2>
+                  <p>186.207</p>
+                  <p>RENIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>76</p>
+                  <h2>Os</h2>
+                  <p>190.23</p>
+                  <p>OSMIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>77</p>
+                  <h2>Ir</h2>
+                  <p>192.217</p>
+                  <p>IRIDIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>78</p>
+                  <h2>Pt</h2>
+                  <p>195.08</p>
+                  <p>PLATINO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>79</p>
+                  <h2>Au</h2>
+                  <p>196.96654</p>
+                  <p>ORO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>80</p>
+                  <h2>Hg</h2>
+                  <p>200.59</p>
+                  <p>MERCURIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>81</p>
+                  <h2>Tl</h2>
+                  <p>204.3833</p>
+                  <p>TALIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>82</p>
+                  <h2>Pb</h2>
+                  <p>207.2</p>
+                  <p>PLOMO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>83</p>
+                  <h2>Bi</h2>
+                  <p>208.98037</p>
+                  <p>BISMUTO</p>
+                </div>
+                <div class="element metalloid">
+                  <p>84</p>
+                  <h2>Po</h2>
+                  <p>(208.9824)</p>
+                  <p>POLONIO</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>85</p>
+                  <h2>At</h2>
+                  <p>(209.9871)</p>
+                  <p>ASTATO</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>86</p>
+                  <h2>Rn</h2>
+                  <p>(222.0176)</p>
+                  <p>RADÓN</p>
+                </div>
+                <!-- Período 7 -->
+                <div class="element alkali-metal">
+                  <p>87</p>
+                  <h2>Fr</h2>
+                  <p>(223)</p>
+                  <p>FRANCIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>88</p>
+                  <h2>Ra</h2>
+                  <p>(226.0254)</p>
+                  <p>RADIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>89</p>
+                  <h2>Ac</h2>
+                  <p>267</p>
+                  <p>ACTINIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>104</p>
+                  <h2>Rf</h2>
+                  <p>(267)</p>
+                  <p>RUTHERFORDIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>105</p>
+                  <h2>Db</h2>
+                  <p>(268)</p>
+                  <p>DUBNIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>106</p>
+                  <h2>Sg</h2>
+                  <p>(271)</p>
+                  <p>SEABORGIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>107</p>
+                  <h2>Bh</h2>
+                  <p>(272)</p>
+                  <p>BOHRIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>108</p>
+                  <h2>Hs</h2>
+                  <p>(270)</p>
+                  <p>HASIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>109</p>
+                  <h2>Mt</h2>
+                  <p>(276)</p>
+                  <p>MEITNERIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>110</p>
+                  <h2>Ds</h2>
+                  <p>(281)</p>
+                  <p>DARMSTADTIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>111</p>
+                  <h2>Rg</h2>
+                  <p>(280)</p>
+                  <p>ROENTGENIO</p>
+                </div>
+                <div class="element transition-metal">
+                  <p>112</p>
+                  <h2>Cn</h2>
+                  <p>(285)</p>
+                  <p>COPERNICIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>113</p>
+                  <h2>Nh</h2>
+                  <p>(284)</p>
+                  <p>NIHONIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>114</p>
+                  <h2>Fl</h2>
+                  <p>(289)</p>
+                  <p>FLEROVIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>115</p>
+                  <h2>Mc</h2>
+                  <p>(288)</p>
+                  <p>MOSCOVIO</p>
+                </div>
+                <div class="element p-block-metal">
+                  <p>116</p>
+                  <h2>Lv</h2>
+                  <p>(293)</p>
+                  <p>LIVERMORIO</p>
+                </div>
+                <div class="element no-metal-halógenos">
+                  <p>117</p>
+                  <h2>Ts</h2>
+                  <p>(294)</p>
+                  <p>TENESINO</p>
+                </div>
+                <div class="element noble-gas">
+                  <p>118</p>
+                  <h2>Og</h2>
+                  <p>(294)</p>
+                  <p>OGANESÓN</p>
+                </div>
+                <!-- Período 8 parcial (hipotéticos) -->
+                <div class="element alkali-metal">
+                  <p>119</p>
+                  <h2>Uue</h2>
+                  <p>?</p>
+                  <p>UNUNENNIO</p>
+                </div>
+                <div class="element alkaline-earth-metal">
+                  <p>120</p>
+                  <h2>Ubn</h2>
+                  <p>?</p>
+                  <p>UNBINILIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>121</p>
+                  <h2>Ubu</h2>
+                  <p>?</p>
+                  <p>UNUNBIO</p>
+                </div>
+                <div class="empty col-span-15"></div>
+              </div>
+              <!-- /.periodic-table -->
+            </div>
+            <!-- /.table-responsive -->
+          </div>
+        </main>
+        <!-- Lantánidos -->
+        <section class="row mt-4" aria-label="Lantánidos">
+          <div class="col-12">
+            <div class="table-responsive">
+              <div class="periodic-table-lanthanides">
+                <div class="empty col-span-1"></div>
+                <div class="element lanthanide">
+                  <p>58</p>
+                  <h2>Ce</h2>
+                  <p>140.116</p>
+                  <p>CERIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>59</p>
+                  <h2>Pr</h2>
+                  <p>140.90765</p>
+                  <p>PRASEODIMIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>60</p>
+                  <h2>Nd</h2>
+                  <p>144.24</p>
+                  <p>NEODIMIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>61</p>
+                  <h2>Pm</h2>
+                  <p>(144.9127)</p>
+                  <p>PROMETIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>62</p>
+                  <h2>Sm</h2>
+                  <p>150.36</p>
+                  <p>SAMARIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>63</p>
+                  <h2>Eu</h2>
+                  <p>151.964</p>
+                  <p>EUROPIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>64</p>
+                  <h2>Gd</h2>
+                  <p>157.25</p>
+                  <p>GADOLINIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>65</p>
+                  <h2>Tb</h2>
+                  <p>158.92534</p>
+                  <p>TERBIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>66</p>
+                  <h2>Dy</h2>
+                  <p>162.50</p>
+                  <p>DISPROSIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>67</p>
+                  <h2>Ho</h2>
+                  <p>164.93032</p>
+                  <p>HOLMIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>68</p>
+                  <h2>Er</h2>
+                  <p>167.26</p>
+                  <p>ERBIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>69</p>
+                  <h2>Tm</h2>
+                  <p>168.93421</p>
+                  <p>TULIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>70</p>
+                  <h2>Yb</h2>
+                  <p>173.04</p>
+                  <p>ITERBIO</p>
+                </div>
+                <div class="element lanthanide">
+                  <p>71</p>
+                  <h2>Lu</h2>
+                  <p>174.967</p>
+                  <p>LUTECIO</p>
+                </div>
+                <div class="empty col-span-2"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Actínidos -->
+        <section class="row mt-3 mb-5" aria-label="Actínidos">
+          <div class="col-12">
+            <div class="table-responsive">
+              <div class="periodic-table-actinides">
+                <div class="empty col-span-1"></div>
+                <div class="element actinide">
+                  <p>90</p>
+                  <h2>Th</h2>
+                  <p>(232.0381)</p>
+                  <p>TORIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>91</p>
+                  <h2>Pa</h2>
+                  <p>(231.03588)</p>
+                  <p>PROTACTINIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>92</p>
+                  <h2>U</h2>
+                  <p>(238.0289)</p>
+                  <p>URANIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>93</p>
+                  <h2>Np</h2>
+                  <p>(237.0482)</p>
+                  <p>NEPTUNIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>94</p>
+                  <h2>Pu</h2>
+                  <p>(244.0642)</p>
+                  <p>PLUTONIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>95</p>
+                  <h2>Am</h2>
+                  <p>(243.0614)</p>
+                  <p>AMERICIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>96</p>
+                  <h2>Cm</h2>
+                  <p>(247.0703)</p>
+                  <p>CURIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>97</p>
+                  <h2>Bk</h2>
+                  <p>(247.0703)</p>
+                  <p>BERKELIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>98</p>
+                  <h2>Cf</h2>
+                  <p>(251.0796)</p>
+                  <p>CALIFORNIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>99</p>
+                  <h2>Es</h2>
+                  <p>(252.0829)</p>
+                  <p>EINSTEINIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>100</p>
+                  <h2>Fm</h2>
+                  <p>(257.0951)</p>
+                  <p>FERMIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>101</p>
+                  <h2>Md</h2>
+                  <p>(258.0984)</p>
+                  <p>MENDELEVIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>102</p>
+                  <h2>No</h2>
+                  <p>(259.1010)</p>
+                  <p>NOBELIO</p>
+                </div>
+                <div class="element actinide">
+                  <p>103</p>
+                  <h2>Lr</h2>
+                  <p>(262.1097)</p>
+                  <p>LAWRENCIO</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <!-- /.bs-inner -->
+    </div>
+    <!-- /.container -->
+    <!-- Bootstrap JS (bundle) -->
+   <script>
+  // Selecciona todos los elementos químicos
+  const elements = document.querySelectorAll(".element");
+
+  elements.forEach((el) => {
+    el.addEventListener("click", () => {
+      // Si ya está activo, lo desactiva
+      if (el.classList.contains("active")) {
+        el.classList.remove("active");
+      } else {
+        // Desactiva cualquier otro activo
+        elements.forEach((e) => e.classList.remove("active"));
+        // Activa el que fue clicado
+        el.classList.add("active");
+      }
+    });
+  });
+</script>
+
+  </body>
+</html>

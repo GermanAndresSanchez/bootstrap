@@ -1,0 +1,286 @@
+/* -----------------------------------
+   ESTILOS GENERALES
+----------------------------------- */
+body {
+  color: #2c0513;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 3rem;
+}
+h3 {
+  color: #2e73d4;
+  font-weight: 600;
+}
+
+/* -----------------------------------
+   CONTENEDOR PRINCIPAL (tu .container)
+----------------------------------- */
+.container {
+  border-radius: 10px;
+  background-color: #896daecf;
+  padding: 10px;
+  max-width: 100%; /* ajusta según quieras */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* -----------------------------------
+   UTILIDADES DE GRID (para reemplazar style="grid-column: span N;")
+----------------------------------- */
+.col-span-1 {
+  grid-column: span 1;
+}
+.col-span-2 {
+  grid-column: span 2;
+}
+.col-span-3 {
+  grid-column: span 3;
+}
+.col-span-4 {
+  grid-column: span 4;
+}
+.col-span-5 {
+  grid-column: span 5;
+}
+.col-span-10 {
+  grid-column: span 10;
+}
+.col-span-15 {
+  grid-column: span 15;
+}
+.col-span-16 {
+  grid-column: span 16;
+}
+
+/* -----------------------------------
+   TABLA PERIÓDICA (GRID)
+----------------------------------- */
+/* usé minmax para que sea algo más responsivo,
+   pero seguimos con 18 columnas lógicas */
+.periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, minmax(60px, 110px));
+  gap: 6px;
+  background-color: #d9bdbd;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 95%;
+  margin: 0 auto;
+  padding: 20px; /* opcional: espacio a los lados */
+  justify-content: center; /* 👈 centra y evita espacios extras */
+}
+
+/* Elementos (celdas) */
+.element {
+  padding: 10px 5px;
+  text-align: center;
+  font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 100;
+  font-size: 13px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(79, 4, 4, 0.08);
+  border: 1.5px solid #e2e0cc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 90px;
+  background-color: #ffffff;
+}
+.element h2 {
+  background-color: #f8feae;
+  border-radius: 50px;
+  color: #000;
+  border: 1px solid #ddd;
+  padding: 2px 6px;
+  display: inline-block;
+  font-size: 1rem;
+}
+/* Efecto al dar click a el mouse */
+
+.element.active {
+  transform: rotate(20deg) scale(1.8);
+  box-shadow: 0 0 20px rgba(6, 243, 231, 0.91), 0 0 40px rgb(5, 245, 97);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.element:hover:not(.active) {
+  transform: scale(1.2);
+  box-shadow: 0 0 10px rgb(255, 6, 251);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.element p {
+  font-size: 17px;
+  margin: 5px 0;
+  text-align: center;
+  white-space: normal; /* permite que el texto salte a otra línea */
+  word-wrap: break-word; /* fuerza salto si una palabra es muy larga */
+  line-height: 1.1; /* separa un poco las líneas */
+}
+
+.element small {
+  font-size: 10px;
+  color: #333;
+}
+/* -----------------------------------
+   COLORES POR FAMILIA (tu paleta)
+----------------------------------- */
+.alkali-metal {
+  background-color: #8e0da2;
+  color: #f9f5f5;
+}
+
+.alkaline-earth-metal {
+  background-color: #dc6f01;
+  color: #ffffff;
+}
+
+.transition-metal {
+  background-color: hsla(60, 96%, 49%, 0.868);
+  color: hsl(247, 92%, 35%);
+}
+
+.lanthanide {
+  background-color: lab(60.34% 44.2 -54.27 / 0.962);
+  color: #000;
+}
+
+.actinide {
+  background-color: #94cefb;
+  color: #000;
+}
+
+.p-block-metal {
+  background-color: #0db745;
+  color: #000;
+}
+
+.metalloid {
+  background-color: #d99b55;
+  color: #ffffff;
+}
+
+.non-metal {
+  background-color: #0aa8f2;
+  color: #f6f6f6;
+}
+
+.noble-gas {
+  background-color: hwb(309 46% 8%);
+  color: #ffffff;
+}
+
+.superheavy {
+  background-color: #8f8888;
+  color: #fff;
+}
+
+.no-metal-halógenos {
+  background-color: rgb(214, 6, 183);
+  color: #ffffff;
+}
+
+/* -----------------------------------
+   LANTÁNIDOS / ACTÍNIDOS (subtablas)
+----------------------------------- */
+.periodic-table-lanthanides,
+.periodic-table-actinides {
+  display: grid;
+  grid-template-columns: repeat(18, minmax(60px, 140px));
+  gap: 6px;
+  padding: 10px;
+  background-color: #d9bdbd;
+  border-radius: 12px;
+  margin: 1rem 0;
+  width: 1850px;
+  justify-content: center; /* 👈 centra y evita espacios extras */
+}
+
+/* -----------------------------------
+   EMPTY / IMAGEN
+----------------------------------- */
+.empty,
+.empty-gold {
+  background: transparent;
+  border: none;
+}
+
+/* si quieres una imagen decorativa en el hueco grande */
+.empty-gold {
+  background-image: url("../img/au.jpg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+
+/* Colores de las cajas pequeñas */
+.color-box-alcalinos,
+.color-box-alcalinoterreos,
+.color-box-transicion,
+.color-box-bloquep,
+.color-box-metaloides,
+.color-box-no-metales,
+.color-box-halogenos,
+.color-box-gases-nobles,
+.color-box-lantanidos,
+.color-box-actinidos {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  margin-right: 6px;
+  border: 1px solid #000;
+  vertical-align: middle;
+}
+
+/* Colores */
+.color-box-alcalinos {
+  background-color: #8e0da2;
+}
+.color-box-alcalinoterreos {
+  background-color: #dc6f01;
+}
+.color-box-transicion {
+  background-color: hsla(60, 96%, 49%, 0.868);
+}
+.color-box-bloquep {
+  background-color: #0db745;
+}
+.color-box-metaloides {
+  background-color: #d99b55;
+}
+.color-box-no-metales {
+  background-color: #0aa8f2;
+}
+.color-box-halogenos {
+  background-color: rgb(214, 6, 183);
+}
+.color-box-gases-nobles {
+  background-color: hwb(309 46% 8%);
+}
+.color-box-lantanidos {
+  background-color: lab(60.34% 44.2 -54.27 / 0.962);
+}
+.color-box-actinidos {
+  background-color: #94cefb;
+}
+
+/* -----------------------------------
+   Ajustes responsivos menores
+----------------------------------- */
+@media (max-width: 900px) {
+  .periodic-table {
+    grid-template-columns: repeat(18, minmax(60px, 80px));
+  }
+  .periodic-table-lanthanides,
+  .periodic-table-actinides {
+    grid-template-columns: repeat(18, minmax(50px, 80px));
+  }
+  .element {
+    min-height: 72px;
+    font-size: 12px;
+  }
+}
